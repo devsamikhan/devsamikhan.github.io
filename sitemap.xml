@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://devsamikhan.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://devsamikhan.github.io/images/tropical-hero.jpg</image:loc>
+      <image:title>Tropical Aqua Systems Architecture Illustration — Sami Ullah Khan</image:title>
+      <image:caption>Minimalist tropical aqua illustration of layered hardware microchips above calm ocean waves</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://devsamikhan.github.io/images/sami1.jpg</image:loc>
+      <image:title>Sami Ullah Khan (Sami Khan) — Systems &amp; Full-Stack Software Engineer</image:title>
+      <image:caption>Portrait of Sami Ullah Khan (@devsamikhan)</image:caption>
+    </image:image>
+  </url>
+</urlset>
