@@ -1,0 +1,39 @@
+# Sami Ullah Khan (devsamikhan)
+
+> Sami Ullah Khan, also known as Sami Khan or devsamikhan, is an AI-first web and software developer from Mianwali, Punjab, Pakistan. He designs what to build, builds it with the help of AI tools like Google Gemini, then reviews, debugs and deploys it himself. He works remotely with clients in Pakistan and worldwide.
+
+## Key facts
+
+- Full name: Sami Ullah Khan
+- Also known as: Sami Khan, Sami, devsamikhan
+- Role: AI-first web and software developer
+- Location: Mianwali, Punjab, Pakistan
+- Education: Intermediate (ICS – Computer Science), Punjab Group of Colleges, Isa Khel, Sargodha Board
+- Email: samikhanniazi278@gmail.com
+- Website: https://devsamikhan.github.io/
+- GitHub: https://github.com/devsamikhan
+- LinkedIn: https://www.linkedin.com/in/devsamikhan1/
+- Facebook: https://www.facebook.com/devsamikhan
+
+## Services
+
+- Web development services in Pakistan: fast, mobile-first business and portfolio websites and landing pages, SEO-ready from day one.
+- Custom software development: dashboards, school and business management systems, admin panels, databases, roles and permissions.
+- AI automation and bots: WhatsApp booking and support bots, website chatbots, AI content and workflow automation.
+- SEO and online presence: on-page and technical SEO, structured data (schema), speed and Core Web Vitals fixes.
+
+## Selected work
+
+- Aether: an experimental programming language built in Rust, aimed at verifiable AI agents and cyber security. https://github.com/devsamikhan/aether
+- BLS School Management System: a live school system handling real student data — admissions, fees, attendance and WhatsApp/SMS parent notifications.
+- Salon Booking Bot: a chat booking bot that handles salon services, time slots and confirmations automatically. https://github.com/devsamikhan/salon-booking-bot
+- Samajh Aaya? and GUPZINO: Urdu educational and comedy YouTube channels produced daily.
+
+## How to hire Sami Ullah Khan
+
+Email samikhanniazi278@gmail.com or message him on LinkedIn or Facebook (devsamikhan). Every project starts with a clear scope and price agreed upfront. He communicates in English and Urdu and works remotely across time zones.
+
+## Pages
+
+- [Home / Portfolio](https://devsamikhan.github.io/): services, selected work, all 34 public GitHub repositories, skills, process and FAQ.
+- [GitHub profile](https://github.com/devsamikhan): all public repositories.
